@@ -139,6 +139,7 @@ EOF
   # Workaround for installing dependencies - END
 
   cd ${DOCUMENT_SERVER_PACKAGE_PATH}
+  sed -i "s/ --threads-max=.*//" ${DOCUMENT_SERVER_PACKAGE_PATH}/deb/build/debian/rules
   PRODUCT_VERSION="${_PRODUCT_VERSION}" BUILD_NUMBER="${_BUILD_NUMBER}${_DEBIAN_PACKAGE_SUFFIX}" make deb
 
   cd ${build_deb_pre_pwd}

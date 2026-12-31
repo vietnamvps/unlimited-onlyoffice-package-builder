@@ -6,8 +6,8 @@ on:
       - builds-debian-11/*
 
 env:
-  DEBIAN_PACKAGE_SUFFIX: -vps
-  TAG_SUFFIX: -vps
+  DEBIAN_PACKAGE_SUFFIX: -vietnamvps
+  TAG_SUFFIX: -vietnamvps
   DISTRO_FULLNAME: Debian 11
   DISTRO_TAG_PREFIX: debian-11
 
